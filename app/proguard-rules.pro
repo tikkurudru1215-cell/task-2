@@ -1,0 +1,2 @@
+-keep class com.example.uiuxapp.** { *; }
+-keepclassmembers class com.example.uiuxapp.** { *; }
